@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>César Real · Portfolio</title>
+  <meta name="description" content="Portfolio de César Real: gestión retail, análisis de datos y automatización." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#inicio" class="logo" id="logo"></a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+      <button id="tema" class="tema" aria-label="Cambiar tema">◐</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-texto">
+        <p class="badge" id="disponible"></p>
+        <h1 id="nombre"></h1>
+        <p class="rol" id="rol"></p>
+        <p class="intro" id="intro"></p>
+        <div class="acciones">
+          <a href="#proyectos" class="btn btn-primario">Ver proyectos</a>
+          <a href="#contacto" class="btn">Contactar</a>
+        </div>
+      </div>
+      <div class="foto" id="foto"></div>
+    </section>
+
+    <section id="sobre-mi" class="seccion reveal">
+      <h2><span>01</span> Sobre mí</h2>
+      <div class="sobre">
+        <div id="sobre-texto"></div>
+        <div class="cifras" id="cifras"></div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="seccion reveal">
+      <h2><span>02</span> Experiencia</h2>
+      <ol class="timeline" id="timeline"></ol>
+      <h3 class="subtitulo">Formación</h3>
+      <ul class="formacion" id="formacion"></ul>
+    </section>
+
+    <section id="proyectos" class="seccion reveal">
+      <h2><span>03</span> Proyectos</h2>
+      <div class="filtros" id="filtros"></div>
+      <div class="grid" id="proyectos-grid"></div>
+    </section>
+
+    <section id="habilidades" class="seccion reveal">
+      <h2><span>04</span> Habilidades</h2>
+      <div class="skills" id="skills"></div>
+    </section>
+
+    <section id="contacto" class="seccion contacto reveal">
+      <h2><span>05</span> Contacto</h2>
+      <p class="grande">¿Hablamos?</p>
+      <a class="email" id="email"></a>
+      <div class="redes" id="redes"></div>
+    </section>
+  </main>
+
+  <footer id="footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
