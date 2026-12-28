@@ -94,7 +94,7 @@ const PORTFOLIO = {
       titulo: "Es Belleza",
       categoria: "Formación",
       estado: "Proyecto propio",
-      imagen: "img/esbelleza.png",
+      imagen: "img/eb-logo.png",
       descripcion:
         "Marca de formación para retail de belleza. Curso online de ventas en seis módulos, guía gratuita «Los 7 KPIs que necesitas dominar» y formación a medida para cadenas y equipos de área.",
       etiquetas: ["Formación", "Marca personal", "Curso online"],
