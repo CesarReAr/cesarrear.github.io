@@ -82,7 +82,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 16px; }
 .hero {
   min-height: 82vh;
   display: grid;
-  grid-template-columns: 1fr 340px;
+  grid-template-columns: 1fr 240px;
   gap: 56px;
   align-items: center;
   padding: 80px 0;
