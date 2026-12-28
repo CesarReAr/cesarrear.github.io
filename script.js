@@ -97,9 +97,7 @@ try {
   if (guardado) root.dataset.theme = guardado;
 } catch {}
 $("tema").addEventListener("click", () => {
-  const oscuroActual =
-    root.dataset.theme === "dark" ||
-    (!root.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+  const oscuroActual = root.dataset.theme === "dark";
   root.dataset.theme = oscuroActual ? "light" : "dark";
   try { localStorage.setItem("tema", root.dataset.theme); } catch {}
 });

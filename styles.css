@@ -1,35 +1,29 @@
+/* Colores de Es Belleza: melocotón de fondo, ciruela de acento y gris del logotipo */
 :root {
-  --bg: #f7f5f0;
-  --surface: #ffffff;
-  --text: #1a1a1a;
-  --muted: #6b6b6b;
-  --border: #e4e0d8;
-  --accent: #d9480f;
-  --accent-soft: #fde8dd;
+  color-scheme: light;
+  --bg: #ffe3cf;
+  --surface: #fff5ed;
+  --text: #2b1a22;
+  --muted: #5e5257;
+  --border: #ecc7b0;
+  --accent: #8a2153;
+  --accent-soft: #fbd0bd;
+  --on-accent: #fff5ed;
   --radius: 14px;
   --max: 1080px;
 }
 
+/* Tema oscuro: solo con el botón */
 :root[data-theme="dark"] {
-  --bg: #111110;
-  --surface: #1b1b19;
-  --text: #f0eee9;
-  --muted: #9a978f;
-  --border: #2c2b28;
-  --accent: #ff7a3d;
-  --accent-soft: #3a2116;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #111110;
-    --surface: #1b1b19;
-    --text: #f0eee9;
-    --muted: #9a978f;
-    --border: #2c2b28;
-    --accent: #ff7a3d;
-    --accent-soft: #3a2116;
-  }
+  color-scheme: dark;
+  --bg: #21121a;
+  --surface: #2e1a25;
+  --text: #ffe9db;
+  --muted: #c4a9ad;
+  --border: #4a2e3b;
+  --accent: #f29bb9;
+  --accent-soft: #4b2136;
+  --on-accent: #21121a;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -153,7 +147,7 @@ h1 {
   transition: transform 0.2s, background 0.2s;
 }
 .btn:hover { transform: translateY(-2px); }
-.btn-primario { background: var(--text); color: var(--bg); border-color: var(--text); }
+.btn-primario { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 
 /* ---------- Secciones ---------- */
 .seccion { padding: 90px 0; border-top: 1px solid var(--border); }
@@ -223,7 +217,7 @@ h2 span {
   color: var(--muted);
   cursor: pointer;
 }
-.filtro.activo { background: var(--text); color: var(--bg); border-color: var(--text); }
+.filtro.activo { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 .card[hidden] { display: none; }
 .card .cabecera { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .card .estado { font-size: 0.75rem; padding: 3px 10px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
