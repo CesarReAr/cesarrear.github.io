@@ -13,7 +13,7 @@ const PORTFOLIO = {
   disponible: true,
 
   sobreMi: [
-    "Empecé en 1994 en el almacén y he crecido dentro de la misma empresa: jefe de almacén, responsable de tienda y, desde 2010, Área Manager en perfumería. Conozco el negocio desde todos los lados.",
+    "Empecé en 1994 en el almacén y he pasado por todos los puestos: jefe de almacén, responsable de tienda, coordinador de puntos de venta y, desde 2018, Área Manager en perfumería. Conozco el negocio desde todos los lados.",
     "Mi especialidad es revertir tiendas con bajo rendimiento: leer bien los KPIs (ticket medio, UPT, conversión), detectar el lastre a tiempo y formar a los responsables para que tomen decisiones con criterio.",
     "Psicólogo de formación y con un máster en IA aplicada, uno las dos cosas: las personas y la tecnología. Por eso desarrollo aplicaciones propias que ahorran horas de reporting cada semana.",
   ],
@@ -26,11 +26,18 @@ const PORTFOLIO = {
 
   experiencia: [
     {
-      periodo: "2010 — Actualidad",
+      periodo: "2018 — Actualidad",
       puesto: "Área Manager",
       empresa: "Perfumería · retail de belleza",
       descripcion:
         "Gestión de un área de tiendas, análisis de KPIs y planificación estratégica. Formación de responsables en análisis comercial y acciones para revertir resultados negativos.",
+    },
+    {
+      periodo: "2010 — 2018",
+      puesto: "Coordinador de Puntos de Venta",
+      empresa: "Perfumería · retail de belleza",
+      descripcion:
+        "Coordinación comercial de los puntos de venta: seguimiento de KPIs, acompañamiento a responsables, campañas en tienda y aperturas.",
     },
     {
       periodo: "2005 — 2010",
