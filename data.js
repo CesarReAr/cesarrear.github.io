@@ -9,13 +9,13 @@ const PORTFOLIO = {
   // Pon tu foto en la carpeta img con este nombre. Si no existe, salen tus iniciales.
   foto: "img/foto.jpg",
   intro:
-    "Más de 30 años en retail, de operario de almacén a Área Manager. Hoy convierto los datos de tienda en decisiones y construyo mis propias herramientas para que los equipos vendan más.",
+    "Más de 30 años en retail. Dirijo 10 perfumerías y un equipo de unas 40 personas. Convierto los datos de tienda en decisiones y construyo mis propias herramientas para que los equipos vendan más.",
   disponible: true,
 
   sobreMi: [
-    "Empecé en 1994 en el almacén y he pasado por todos los puestos: jefe de almacén, responsable de tienda, coordinador de puntos de venta y, desde 2018, Área Manager en perfumería. Conozco el negocio desde todos los lados.",
+    "Llevo desde 1994 en la misma empresa y conozco el negocio desde todos los lados: almacén, tienda, coordinación y, desde 2018, dirección de área en perfumería.",
     "Mi especialidad es revertir tiendas con bajo rendimiento: leer bien los KPIs (ticket medio, UPT, conversión), detectar el lastre a tiempo y formar a los responsables para que tomen decisiones con criterio.",
-    "Psicólogo de formación y con un máster en IA aplicada, uno las dos cosas: las personas y la tecnología. Por eso desarrollo aplicaciones propias que ahorran horas de reporting cada semana.",
+    "Con formación en psicología y un máster en IA aplicada, uno las dos cosas: las personas y la tecnología. Por eso desarrollo aplicaciones propias que ahorran horas de reporting cada semana.",
   ],
 
   cifras: [
@@ -60,7 +60,7 @@ const PORTFOLIO = {
   ],
 
   formacion: [
-    "Licenciatura en Psicología Clínica",
+    "Formación en psicología clínica (CIP)",
     "Máster en Inteligencia Artificial Aplicada",
     "Grado Superior en Gestión y Administración de Empresas",
     "Curso de Digitalización y Transformación Digital",
