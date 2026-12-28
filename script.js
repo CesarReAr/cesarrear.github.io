@@ -8,7 +8,7 @@ $("logo").textContent = iniciales + ".";
 $("nombre").textContent = d.nombre;
 $("rol").textContent = d.rol;
 $("intro").textContent = d.intro;
-$("disponible").textContent = d.disponible ? "Abierto a nuevas oportunidades" : d.ubicacion;
+$("disponible").textContent = d.disponible ? "Siempre con ganas de hablar de retail" : d.ubicacion;
 document.title = `${d.nombre} · Portfolio`;
 
 // Foto (si no carga, salen las iniciales)

@@ -1,14 +1,15 @@
-/* Colores de Es Belleza: melocotón de fondo, ciruela de acento y gris del logotipo */
+/* Colores de esbelleza.org: crema de fondo, granate tostado de acento y detalle dorado */
 :root {
   color-scheme: light;
-  --bg: #ffe3cf;
-  --surface: #fff5ed;
-  --text: #2b1a22;
-  --muted: #5e5257;
-  --border: #ecc7b0;
-  --accent: #8a2153;
-  --accent-soft: #fbd0bd;
-  --on-accent: #fff5ed;
+  --bg: #fcfaf6;
+  --surface: #ffffff;
+  --text: #251e19;
+  --muted: #6a615b;
+  --border: #e2ddd5;
+  --accent: #713c31;
+  --accent-soft: #f0eae1;
+  --on-accent: #fcfaf6;
+  --gold: #c9a25d;
   --radius: 14px;
   --max: 1080px;
 }
@@ -16,14 +17,15 @@
 /* Tema oscuro: solo con el botón */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #21121a;
-  --surface: #2e1a25;
-  --text: #ffe9db;
-  --muted: #c4a9ad;
-  --border: #4a2e3b;
-  --accent: #f29bb9;
-  --accent-soft: #4b2136;
-  --on-accent: #21121a;
+  --bg: #171310;
+  --surface: #221c18;
+  --text: #f1eee9;
+  --muted: #aaa39b;
+  --border: #38312d;
+  --accent: #dfa996;
+  --accent-soft: #2f2722;
+  --on-accent: #1c1410;
+  --gold: #c9a25d;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -120,10 +122,8 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 16px; }
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--accent);
-  animation: pulso 2s infinite;
+  background: var(--gold);
 }
-@keyframes pulso { 50% { opacity: 0.3; } }
 
 h1 {
   font-family: "Instrument Serif", serif;
@@ -264,7 +264,7 @@ h2 span {
   font-family: "Instrument Serif", serif;
   font-size: clamp(1.8rem, 6vw, 4rem);
   margin: 12px 0 32px;
-  border-bottom: 2px solid var(--accent);
+  border-bottom: 2px solid var(--gold);
   word-break: break-all;
 }
 .email:hover { color: var(--accent); }
